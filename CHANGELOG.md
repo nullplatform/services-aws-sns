@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/nullplatform/services-aws-sns/compare/v1.1.0...v1.1.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency opentofu/opentofu to v1.13.11 ([#24](https://github.com/nullplatform/services-aws-sns/issues/24)) ([6b86edf](https://github.com/nullplatform/services-aws-sns/commit/6b86edfb104bd58494f55928a687102948e5e4ab))
+
 ## [1.1.0](https://github.com/nullplatform/services-aws-sns/compare/v1.0.8...v1.1.0) (2026-11-19)
 
 
