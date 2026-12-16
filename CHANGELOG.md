@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/nullplatform/services-aws-sns/compare/v1.1.1...v1.1.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump nullplatform/scopes/worker-bridge from 2.0.7 to 2.0.9 ([#25](https://github.com/nullplatform/services-aws-sns/issues/25)) ([2319c52](https://github.com/nullplatform/services-aws-sns/commit/2319c52d83fb695a829af899c6b036cd3936bca0))
+
 ## [1.1.1](https://github.com/nullplatform/services-aws-sns/compare/v1.1.0...v1.1.1) (2026-12-09)
 
 
